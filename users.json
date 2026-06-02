@@ -1,0 +1,122 @@
+{
+    "123": {
+        "username": "123",
+        "display_name": "123",
+        "password": "222",
+        "coins": 2,
+        "total_score": 0,
+        "avatar_style": "avataaars",
+        "avatar_seed": "123",
+        "inventory": {
+            "delete_wrong": 0,
+            "sprint": 0,
+            "berserk": 0,
+            "holy": 0
+        }
+    },
+    "878": {
+        "username": "878",
+        "display_name": "878",
+        "password": "123",
+        "coins": 40,
+        "total_score": 0,
+        "avatar_style": "avataaars",
+        "avatar_seed": "6666666",
+        "inventory": {
+            "delete_wrong": 1,
+            "sprint": 0,
+            "berserk": 0,
+            "holy": 0
+        }
+    },
+    "999": {
+        "username": "999",
+        "display_name": "999",
+        "password": "111",
+        "coins": 0,
+        "total_score": 0,
+        "avatar_style": "avataaars",
+        "avatar_seed": "999",
+        "inventory": {
+            "delete_wrong": 4,
+            "sprint": 0,
+            "berserk": 1,
+            "holy": 1
+        }
+    },
+    "hhh": {
+        "username": "hhh",
+        "display_name": "hhh",
+        "password": "c7e616822f366fb1b5e0756af498cc11d2c0862edcb32ca65882f622ff39de1b",
+        "coins": 31,
+        "total_score": 4181,
+        "avatar_style": "bottts",
+        "avatar_seed": "0000",
+        "inventory": {
+            "delete_wrong": 4,
+            "sprint": 0,
+            "berserk": 0,
+            "holy": 0
+        }
+    },
+    "444": {
+        "username": "444",
+        "display_name": "444",
+        "password": "222",
+        "coins": 662,
+        "total_score": 0,
+        "avatar_style": "avataaars",
+        "avatar_seed": "444",
+        "inventory": {
+            "delete_wrong": 3,
+            "sprint": 0,
+            "berserk": 1,
+            "holy": 0
+        }
+    },
+    "0000": {
+        "username": "0000",
+        "display_name": "0000",
+        "password": "c7e616822f366fb1b5e0756af498cc11d2c0862edcb32ca65882f622ff39de1b",
+        "coins": 0,
+        "total_score": 0,
+        "avatar_style": "avataaars",
+        "avatar_seed": "0000",
+        "inventory": {
+            "delete_wrong": 3,
+            "sprint": 1,
+            "berserk": 0,
+            "holy": 1
+        }
+    },
+    "我是誰": {
+        "username": "我是誰",
+        "display_name": "我是誰",
+        "password": "f6e0a1e2ac41945a9aa7ff8a8aaa0cebc12a3bcc981a929ad5cf810a090e11ae",
+        "coins": 49,
+        "total_score": 4381,
+        "avatar_style": "lorelei",
+        "avatar_seed": "happy",
+        "inventory": {
+            "delete_wrong": 1,
+            "sprint": 0,
+            "berserk": 0,
+            "holy": 0
+        }
+    },
+    "test": {
+        "username": "test",
+        "display_name": "test",
+        "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+        "coins": 999999982321,
+        "total_score": 14353,
+        "avatar_style": "pixel-art",
+        "avatar_seed": "謝新達台灣大總統",
+        "inventory": {
+            "delete_wrong": 1042,
+            "sprint": 1020,
+            "berserk": 1010,
+            "holy": 998
+        }
+    }
+}

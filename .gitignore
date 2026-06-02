@@ -1,0 +1,12 @@
+# 忽略虛擬環境
+myenv/
+venv/
+.venv/
+
+# 忽略 Python 暫存檔
+__pycache__/
+*.pyc
+
+# (選填) 如果不想把目前測試的玩家資料和排行榜上傳，也可以忽略這兩個
+# users.json
+# leaderboard.json
